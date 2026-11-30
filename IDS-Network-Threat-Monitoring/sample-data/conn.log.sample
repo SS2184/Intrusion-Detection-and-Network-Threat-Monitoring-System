@@ -1,0 +1,4 @@
+{"ts":1794554834.75,"id.orig_h":"10.10.10.66","id.orig_p":38497,"id.resp_h":"10.10.10.20","id.resp_p":80,"proto":"tcp","conn_state":"REJ"}
+{"ts":1794554834.76,"id.orig_h":"10.10.10.66","id.orig_p":38497,"id.resp_h":"10.10.10.20","id.resp_p":22,"proto":"tcp","conn_state":"RSTR"}
+{"ts":1794554834.77,"id.orig_h":"10.10.10.66","id.orig_p":38498,"id.resp_h":"10.10.10.20","id.resp_p":443,"proto":"tcp","conn_state":"REJ"}
+{"ts":1794554901.12,"id.orig_h":"10.10.10.10","id.orig_p":51022,"id.resp_h":"10.10.10.20","id.resp_p":80,"proto":"tcp","conn_state":"SF"}

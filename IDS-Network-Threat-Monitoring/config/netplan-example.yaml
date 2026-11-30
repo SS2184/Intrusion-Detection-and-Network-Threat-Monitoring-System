@@ -1,0 +1,12 @@
+# /etc/netplan/50-cloud-init.yaml on each Ubuntu VM (target-server shown; change the address)
+# enp0s3 = NAT (internet), enp0s8 = labnet (isolated lab, static address)
+network:
+  version: 2
+  ethernets:
+    enp0s3:
+      dhcp4: true
+      dhcp6: true
+    enp0s8:
+      addresses:
+        - "10.10.10.20/24"
+      accept-ra: true
