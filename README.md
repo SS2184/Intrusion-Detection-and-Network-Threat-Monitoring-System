@@ -24,7 +24,9 @@ In controlled evaluation the system detected **100%** of 40 launched attacks, wi
 
 ## Architecture
 
-![Architecture](docs/architecture.png)
+<img width="1596" height="1692" alt="architecture" src="https://github.com/user-attachments/assets/28c66d04-fd61-482a-a946-08dca80afa7f" />
+
+
 
 Traffic on an isolated network is copied to a monitor via a mirror (promiscuous) port,
 captured by Zeek into JSON logs, analyzed by a Python detection engine, stored in an
